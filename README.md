@@ -6,11 +6,9 @@
   <a href="https://github.com/kiminiai/?tab=repositories"><img alt="All repositories" src="https://img.shields.io/badge/All%20repositories-303b50?style=flat-square&amp;logo=github&amp;logoColor=white"/></a>
 </p>
 
-## About me
+## Interests
 
-I spent two years in mobility IoT, checking vehicle diagnostic data and testing fleet management software. Today I build models for batteries and industrial equipment.
-
-One question guides my work: **does a model still work on a different vehicle, a new experiment, or a later month?**
+I'm interested in using time series data to track battery health and detect equipment faults. I'm also exploring how language models can help people find relevant safety information.
 
 ## Selected projects
 
